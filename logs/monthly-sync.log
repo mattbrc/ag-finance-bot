@@ -1,0 +1,260 @@
+{
+  "month": "2026-03",
+  "month_header": "March",
+  "month_header_row": 4,
+  "sheet_tab": "2026",
+  "summary_paths": {
+    "studio": "data/2026-03-studio-summary.json",
+    "base": "data/2026-03-base-summary.json"
+  },
+  "source_summaries": {
+    "studio": {
+      "month": "2026-03",
+      "currency": "USD",
+      "successful_charge_count": 13,
+      "gross_revenue": 304.0,
+      "stripe_fees": 12.76,
+      "net_revenue": 291.24
+    },
+    "base": {
+      "month": "2026-03",
+      "currency": "USD",
+      "successful_charge_count": 14,
+      "substack_revenue": 63.75,
+      "lee_coaching_revenue": 299.0,
+      "stripe_fees": 21.16,
+      "net_revenue": 341.59
+    }
+  },
+  "updated_cells": [
+    {
+      "label": "app",
+      "range": "2026!D5",
+      "value": 304.0
+    },
+    {
+      "label": "substack",
+      "range": "2026!D6",
+      "value": 63.75
+    },
+    {
+      "label": "lee coaching",
+      "range": "2026!D11",
+      "value": 299.0
+    },
+    {
+      "label": "process. fees",
+      "range": "2026!D23",
+      "value": 33.92
+    }
+  ],
+  "total_updated_cells": 4
+}
+{
+  "month": "2026-04",
+  "month_header": "April",
+  "month_header_row": 4,
+  "sheet_tab": "2026",
+  "summary_paths": {
+    "studio": "data/2026-04-studio-summary.json",
+    "base": "data/2026-04-base-summary.json"
+  },
+  "source_summaries": {
+    "studio": {
+      "month": "2026-04",
+      "currency": "USD",
+      "successful_charge_count": 13,
+      "gross_revenue": 508.0,
+      "stripe_fees": 18.67,
+      "net_revenue": 489.33
+    },
+    "base": {
+      "month": "2026-04",
+      "currency": "USD",
+      "successful_charge_count": 14,
+      "substack_revenue": 108.75,
+      "lee_coaching_revenue": 299.0,
+      "stripe_fees": 26.96,
+      "net_revenue": 380.79
+    }
+  },
+  "updated_cells": [
+    {
+      "label": "app",
+      "range": "2026!E5",
+      "value": 508.0
+    },
+    {
+      "label": "substack",
+      "range": "2026!E6",
+      "value": 108.75
+    },
+    {
+      "label": "lee coaching",
+      "range": "2026!E11",
+      "value": 299.0
+    },
+    {
+      "label": "process. fees",
+      "range": "2026!E23",
+      "value": 45.63
+    }
+  ],
+  "total_updated_cells": 4
+}
+{
+  "month": "2026-05",
+  "month_header": "May",
+  "month_header_row": 4,
+  "sheet_tab": "2026",
+  "summary_paths": {
+    "studio": "data/2026-05-studio-summary.json",
+    "base": "data/2026-05-base-summary.json"
+  },
+  "source_summaries": {
+    "studio": {
+      "month": "2026-05",
+      "currency": "USD",
+      "successful_charge_count": 12,
+      "gross_revenue": 280.0,
+      "stripe_fees": 11.76,
+      "net_revenue": 268.24
+    },
+    "base": {
+      "month": "2026-05",
+      "currency": "USD",
+      "successful_charge_count": 12,
+      "substack_revenue": 98.75,
+      "lee_coaching_revenue": 299.0,
+      "stripe_fees": 25.06,
+      "net_revenue": 372.69
+    }
+  },
+  "updated_cells": [
+    {
+      "label": "app",
+      "range": "2026!F5",
+      "value": 280.0
+    },
+    {
+      "label": "substack",
+      "range": "2026!F6",
+      "value": 98.75
+    },
+    {
+      "label": "lee coaching",
+      "range": "2026!F11",
+      "value": 299.0
+    },
+    {
+      "label": "process. fees",
+      "range": "2026!F23",
+      "value": 36.82
+    }
+  ],
+  "total_updated_cells": 4
+}
+{
+  "month": "2026-06",
+  "month_header": "June",
+  "month_header_row": 4,
+  "sheet_tab": "2026",
+  "summary_paths": {
+    "studio": "data/2026-06-studio-summary.json",
+    "base": "data/2026-06-base-summary.json"
+  },
+  "source_summaries": {
+    "studio": {
+      "month": "2026-06",
+      "currency": "USD",
+      "successful_charge_count": 12,
+      "gross_revenue": 280.0,
+      "stripe_fees": 11.76,
+      "net_revenue": 268.24
+    },
+    "base": {
+      "month": "2026-06",
+      "currency": "USD",
+      "successful_charge_count": 11,
+      "substack_revenue": 48.75,
+      "lee_coaching_revenue": 299.0,
+      "stripe_fees": 18.31,
+      "net_revenue": 329.44
+    }
+  },
+  "updated_cells": [
+    {
+      "label": "app",
+      "range": "2026!G5",
+      "value": 280.0
+    },
+    {
+      "label": "substack",
+      "range": "2026!G6",
+      "value": 48.75
+    },
+    {
+      "label": "lee coaching",
+      "range": "2026!G11",
+      "value": 299.0
+    },
+    {
+      "label": "process. fees",
+      "range": "2026!G23",
+      "value": 30.07
+    }
+  ],
+  "total_updated_cells": 4
+}
+{
+  "month": "2026-07",
+  "month_header": "July",
+  "month_header_row": 4,
+  "sheet_tab": "2026",
+  "summary_paths": {
+    "studio": "data/2026-07-studio-summary.json",
+    "base": "data/2026-07-base-summary.json"
+  },
+  "source_summaries": {
+    "studio": {
+      "month": "2026-07",
+      "currency": "USD",
+      "successful_charge_count": 17,
+      "gross_revenue": 1240.0,
+      "stripe_fees": 41.11,
+      "net_revenue": 1198.89
+    },
+    "base": {
+      "month": "2026-07",
+      "currency": "USD",
+      "successful_charge_count": 11,
+      "substack_revenue": 242.75,
+      "lee_coaching_revenue": 299.0,
+      "stripe_fees": 23.43,
+      "net_revenue": 518.32
+    }
+  },
+  "updated_cells": [
+    {
+      "label": "app",
+      "range": "2026!H5",
+      "value": 1240.0
+    },
+    {
+      "label": "substack",
+      "range": "2026!H6",
+      "value": 242.75
+    },
+    {
+      "label": "lee coaching",
+      "range": "2026!H11",
+      "value": 299.0
+    },
+    {
+      "label": "process. fees",
+      "range": "2026!H23",
+      "value": 64.54
+    }
+  ],
+  "total_updated_cells": 4
+}

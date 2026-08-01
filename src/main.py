@@ -17,7 +17,7 @@ from googleapiclient.discovery import build
 
 DATA_DIR = Path("data")
 GOOGLE_SCOPES = ["https://www.googleapis.com/auth/spreadsheets"]
-LEE_COACHING_AMOUNTS_CENTS = {29900, 34900, 39900}
+LEE_COACHING_AMOUNTS_CENTS = {19900, 29900, 34900, 39900}
 ACCOUNT_KEY_ENV = {
     "studio": "STRIPE_STUDIO_API_KEY",
     "base": "STRIPE_BASE_API_KEY",

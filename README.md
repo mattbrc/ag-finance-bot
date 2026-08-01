@@ -202,4 +202,4 @@ Then enable cron once you trust the numbers and the email notifications.
 - If `RESEND_API_KEY` and `RESEND_FROM_EMAIL` are set, the monthly sync sends success/failure email notifications to `director@acidgambit.com` and cc's `lee@acidgambit.com` with the sheet link.
 - Start sheet writes with a single explicit A1 cell test before adding any row/column lookup logic.
 - The monthly sheet sync locates the month column by the month header text and writes:
-  `App` from studio gross revenue, `Substack` from base charges that are not `299/349/399`, `Lee Coaching` from base charges that are exactly `299/349/399`, and `process. fees` from the combined Stripe fees across both accounts.
+  `App` from studio gross revenue, `Substack` from base charges that are not `199/299/349/399`, `Lee Coaching` from base charges that are exactly `199/299/349/399`, and `process. fees` from the combined Stripe fees across both accounts.
